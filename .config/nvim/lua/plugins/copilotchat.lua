@@ -11,7 +11,7 @@ build = "make tiktoken",
 		local select = require('CopilotChat.select')
 		chat.setup({
 		  log_level = 'info',
-		  model = 'claude-3.5-sonnet',
+		  model = 'claude-4.5-sonnet',
 		  question_header = ' ' .. '🤔' .. ' ',
 		  answer_header = ' ' .. '🤖' .. ' ',
 		  error_header = ' ' .. '🚨' .. ' ',
